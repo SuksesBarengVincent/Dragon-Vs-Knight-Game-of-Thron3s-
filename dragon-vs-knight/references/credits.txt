@@ -1,0 +1,11 @@
+Put this in the description wherever the film is published. The two licences require it.
+
+3D models, both modified for this video:
+"Animated Dragon Three Motion Loops" by LasquetiSpice
+https://sketchfab.com/3d-models/eca98cf6cd084c1596cecf716e110c29
+"Heavy Knight" by JakeHoughton
+https://sketchfab.com/3d-models/2343cc4a52be4f1eaa64c995886f8273
+License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+Sky, ground and rocks: Poly Haven, https://polyhaven.com (CC0, credit not required)
+Rendered in Blender. Sound made in code.
